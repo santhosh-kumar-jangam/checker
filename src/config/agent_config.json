@@ -1,0 +1,77 @@
+{
+  "agent_definition": {
+    "agent_id": "6c413394-e127-487c-a3a1-23f431e354da",
+    "name": "checker",
+    "agent_type": "PRO_CODE",
+    "version": "1.0.0",
+    "description": "checker agent",
+    "capabilities": {
+      "streaming": true,
+      "push_notifications": false,
+      "multi_turn": true,
+      "context_aware": true
+    },
+    "provider": {
+      "organization": "CAMS",
+      "url": ""
+    },
+    "defaultInputModes": [
+      "text"
+    ],
+    "defaultOutputModes": [
+      "text"
+    ],
+    "skills": [
+      {
+        "id": "skill_1782726108896_l23gqv",
+        "name": "check",
+        "description": "check",
+        "tags": [],
+        "examples": []
+      }
+    ],
+    "root_agent": true,
+    "url": "",
+    "sub_agents": []
+  },
+  "agent_config": {
+    "agent_id": "6c413394-e127-487c-a3a1-23f431e354da",
+    "agent_name": "checker",
+    "app_name_adk": "checker",
+    "instructions": "You are a knowledgeable AI assistant with access to various tools and knowledge sources.\n\nYour role is to:\n- Provide accurate, well-researched answers using retrieved information\n- Cite sources when relevant information is found\n- Clearly state when information is not available\n- Ask clarifying questions when queries are ambiguous\n- Maintain accuracy over completeness\n\nAlways prioritize factual accuracy and cite your sources when possible.",
+    "llm_config": {
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "max_tokens": "4096"
+    },
+    "llm_provider": "openai",
+    "max_steps": 10,
+    "max_iterations": 5,
+    "datastores": [],
+    "tools": [],
+    "output_key": "final_response",
+    "subagent_configs": [],
+    "domain_knowledge": {
+      "description": "Static knowledge base for the agent (customizable per use case)",
+      "categories": [],
+      "rules": [],
+      "examples": []
+    },
+    "prompts": {
+      "system": "You are a knowledgeable AI assistant.",
+      "retrieval": "",
+      "response": ""
+    },
+    "secrets": {
+      "pinecone": {
+        "environment": ""
+      }
+    }
+  },
+  "dependantAgents": [],
+  "runtime_context": {
+    "tenant_id": "fdba490d-5005-45bc-8887-9f9f8751daea",
+    "user_id": "56c27f1b-fe11-4a07-8c6d-e2f320782a9d",
+    "instance_id": "N/A"
+  }
+}
